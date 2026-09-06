@@ -1,0 +1,1 @@
+import{Dn as Y,T as DU,Tt as Me,nt as IU}from"./chunk-BWq9O0Bd.js";var d=(()=>{class e{get myRole(){return Me.myRole}get canEditTabletop(){return IU(Me.myRole)}get canSeeHidden(){return DU(Me.myRole)}static{this.ɵfac=function(i){return new(i||e)}}static{this.ɵprov=Y({token:e,factory:e.ɵfac,providedIn:`root`})}}return e})();export{d as t};

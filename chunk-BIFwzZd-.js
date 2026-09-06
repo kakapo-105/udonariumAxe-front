@@ -1,0 +1,1 @@
+import{Fa as ym,fa as v,v as C}from"./chunk-BWq9O0Bd.js";var a=new C(`TRANSLATE_FN`,{providedIn:`root`,factory:()=>{let n=v(ym);return(e,c)=>n.translate(e,c)}});export{a as t};
